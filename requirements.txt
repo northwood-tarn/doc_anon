@@ -1,0 +1,11 @@
+spacy
+python-docx
+pdfplumber
+pymupdf
+pdf2image
+pytesseract
+opencv-python
+Pillow
+PySide6
+pytest
+loguru
